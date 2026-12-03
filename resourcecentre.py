@@ -20,6 +20,9 @@ laptops = [
     ["L003", "HP Pavilion Plus 14", "Yes", ""],
 ]
 
+def print_header(message):
+    print_header("Add an item")
+
 def count_available(items):
  count = 0
  for item in items:
@@ -152,8 +155,7 @@ def go():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
+
 
 
 go()
